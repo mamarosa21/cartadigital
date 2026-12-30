@@ -10,3 +10,70 @@ body{font-family:MRBody,Arial,sans-serif}h1,h2,h3,.brand strong{font-family:MRDi
 .product .photo:not(.bottle){background:#12100f}.product .photo:not(.bottle) img{object-fit:contain}.product .photo{aspect-ratio:1.24}.product-visual .photo{background:#111}.hero-slide{background-position:right center}.hero .primary{box-shadow:0 5px 16px #a70d2040}
 .hero{height:clamp(260px,26vw,325px);background:#100b0a}.hero-slide{background-color:#100b0a;background-size:100% 100%,auto 119%;background-repeat:no-repeat;background-position:center,right center}.hero h1{font-size:clamp(46px,5.7vw,79px)}.hero-price{color:var(--gold);font-weight:900;white-space:nowrap}.hero-copy{max-width:60%}.hero-slide.active .hero-copy{animation:hero-in .5s ease both}@keyframes hero-in{from{transform:translateX(-28px);opacity:0}to{transform:translateX(0);opacity:1}}
 @media(max-width:650px){.hero{height:248px}.hero-slide{background-size:100% 100%,auto 100%;background-position:center,67% center;background-image:linear-gradient(90deg,#100b0af5 0%,#100b0ac4 40%,#100b0a18 76%),var(--banner)}.hero h1{font-size:44px}.hero-copy{max-width:73%}.hero p{line-height:1.25}.hero-price{display:inline-block}}
+
+/* V3: integración fotográfica y composición publicitaria */
+.hero{background:#100b0a}
+.hero-slide{isolation:isolate;background-image:none!important;background-color:#100b0a!important;overflow:hidden}
+.hero-slide::before{content:"";position:absolute;inset:0 0 0 auto;width:72%;background:var(--banner) no-repeat right center;background-size:auto 119%;-webkit-mask-image:linear-gradient(90deg,transparent 0%,transparent 10%,#000 49%);mask-image:linear-gradient(90deg,transparent 0%,transparent 10%,#000 49%);z-index:-1}
+.hero-slide::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#100b0a 0%,#100b0a 20%,transparent 66%);z-index:-1;pointer-events:none}
+.hero-copy{position:relative;z-index:1;padding-left:5.1%;max-width:65%}
+.hero h1{font-size:clamp(47px,6.3vw,87px);line-height:.94;letter-spacing:-1.55px;text-shadow:0 3px 18px #0006}
+.hero .eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--gold);font-weight:700;letter-spacing:2px}
+.hero .eyebrow::before{content:"";display:inline-block;width:19px;height:3px;background:var(--red);border-radius:2px}
+.hero-meta{display:flex;align-items:center;gap:12px;margin:12px 0 15px;font-size:14px;color:#e4dcd5;flex-wrap:wrap}
+.hero-price{display:inline-flex;align-items:baseline;gap:4px;font-family:MRDisplay,Impact,sans-serif;font-size:25px;line-height:1;border-left:2px solid #d62625;padding-left:10px;letter-spacing:.1px}
+.hero-price small{font-family:MRBody,Arial,sans-serif;font-size:10px;font-weight:700;text-transform:uppercase;color:var(--gold)}
+.hero .primary{border-radius:7px;letter-spacing:.4px;padding:12px 19px}
+.hero-control{z-index:3}
+.product .photo img[src*="/soda-"],.product .photo img[src*="/drink-"],.product .photo img[src*="/garnish-"]{object-fit:contain;background:#100e0d}
+
+/* Social: fotografía integrated into the dark advertising card */
+.social-banner{position:relative;isolation:isolate;overflow:hidden;min-height:205px;padding:29px 34px;background:#21100e;border:1px solid #703129;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.social-copy{z-index:2;position:relative;max-width:62%}
+.social-kicker{display:block;font-size:10px;font-weight:700;letter-spacing:2px;color:var(--gold);margin-bottom:7px}
+.social-banner h2{font-size:clamp(29px,4vw,48px);line-height:1.03;max-width:500px;margin:0}
+.social-banner p{font-size:14px;max-width:445px;margin:9px 0 16px;color:#ded4cf}
+.social-banner #socialLinks{margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.social-art{position:absolute;inset:0 0 0 40%;background:url('img/banner-0.webp') no-repeat right center;background-size:auto 120%;z-index:-1}
+.social-art::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#21100e 0%,#21100ee8 14%,#21100e20 72%)}
+.social-badges{position:absolute;right:22px;bottom:17px;display:flex;gap:9px}
+.social-badge{width:39px;height:39px;border:1px solid #ffffff50;border-radius:12px;display:grid;place-items:center;color:white;box-shadow:0 6px 16px #0005;font-size:29px;font-weight:bold;line-height:1}
+.social-badge svg{width:22px;height:22px}
+.social-badge.ig{background:#bc2265}.social-badge.fb{background:#1877f2}.social-badge.tt{background:#151515}
+.blink-credit{color:var(--gold);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.blink-credit:hover{color:#fff}
+.help-btn{padding:0;width:56px;height:56px;border-radius:50%;background:#25d366;color:white;justify-content:center;gap:0;box-shadow:0 5px 18px #0009;border:1px solid #ffffff36;overflow:visible}
+.help-btn svg{width:32px;height:32px}
+.help-btn .help-bubble{position:absolute;right:calc(100% + 12px);top:50%;transform:translateY(-50%);padding:10px 13px;background:#fff;color:#15251b;border-radius:13px 13px 2px 13px;white-space:nowrap;font-size:12px;font-weight:700;box-shadow:0 4px 15px #0006}
+.help-bubble::after{content:"";position:absolute;right:-6px;top:50%;width:12px;height:12px;background:#fff;transform:translateY(-50%) rotate(45deg);border-radius:1px}
+.help-btn:hover{background:#1caf58}
+
+/* Checkout: métodos visuales y propina */
+.payment-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.payment-card{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;min-height:88px;padding:11px 5px;border:1px solid #414141;border-radius:12px;background:#232323;cursor:pointer;color:#efefef;font-size:12px;overflow:hidden}
+.payment-card input{position:absolute;top:7px;right:7px;width:14px;height:14px;margin:0;accent-color:var(--gold);padding:0}
+.payment-card:has(input:checked){background:#332a15;border:2px solid var(--gold);padding:10px 4px}
+.payment-card:has(input:focus-visible){outline:2px solid #fff;outline-offset:2px}
+.payment-icon{display:grid;place-items:center;width:39px;height:39px;border-radius:8px;background:#333;color:var(--gold);overflow:hidden}
+.payment-icon img{width:100%;height:100%;object-fit:contain;background:#fff}
+.payment-icon svg{width:29px;height:29px}
+.tip-box{padding:12px;border:1px solid #4a4029;border-radius:12px;background:#211e18}
+.tip-box legend{padding:0 5px}
+.tip-options{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}
+.tip-options button{padding:11px 3px;font-weight:700;font-size:12px;border:1px solid #555;border-radius:8px;background:#303030;color:white}
+.tip-options button[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:#171717}
+.tip-custom{display:flex;align-items:center;gap:10px;margin:12px 0 5px;font-size:12px;color:#ddd}
+.tip-custom input{width:112px;margin-left:auto;padding:9px}
+.tip-box .hint{margin:5px 0 0}
+@media(max-width:650px){
+.hero-slide::before{width:80%;background-size:auto 100%;background-position:right center;-webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 49%);mask-image:linear-gradient(90deg,transparent 0%,#000 49%)}
+.hero-slide::after{background:linear-gradient(90deg,#100b0a 0%,#100b0a88 26%,transparent 75%)}
+.hero h1{font-size:clamp(38px,10.4vw,49px);letter-spacing:-.7px}
+.hero-copy{max-width:78%;padding:16px 13px}.hero-meta{font-size:11px;gap:5px;flex-wrap:wrap;margin:10px 0;max-width:210px}.hero-price{font-size:20px;padding-left:6px}.hero .primary{padding:10px 10px;font-size:10px}
+.social-banner{padding:20px 15px;min-height:195px}.social-copy{max-width:80%}.social-banner h2{font-size:30px}.social-banner p{font-size:12px;max-width:235px}.social-art{left:32%}.social-art::before{background:linear-gradient(90deg,#21100e 0%,#21100ed0 25%,#21100e30 100%)}.social-badges{bottom:10px;right:10px;gap:5px}.social-badge{width:26px;height:26px;border-radius:7px;font-size:21px}.social-badge svg{width:15px;height:15px}.help-btn{width:50px;height:50px;right:12px;bottom:77px}.help-btn svg{width:29px;height:29px}.help-btn .help-bubble{font-size:11px;padding:8px 10px}
+.payment-grid{gap:6px}.payment-card{font-size:10px;min-height:79px}.payment-icon{width:34px;height:34px}.tip-options button{font-size:11px}.summary .total{font-size:19px}
+}
+/* La máscara comienza en el borde real de la fotografía, no del lienzo. */
+.hero-slide::before{width:min(72%,clamp(550px,55vw,688px));background-size:cover}
+.social-art{background-size:cover}
+@media(max-width:650px){.hero-slide::before{width:80%;background-size:cover;background-position:right center}}

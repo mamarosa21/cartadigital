@@ -51,3 +51,8 @@ const FRONT_PHOTOS={
 'Guarniciones':['burger-14','burger-15','burger-13','burger-13','extra-0','extra-1','extra-2','extra-3','extra-4','extra-5']
 };
 for(const [category,photos] of Object.entries(FRONT_PHOTOS))MENU.filter(p=>p.cat===category).forEach((p,i)=>p.img=photos[i]);
+
+// V3: guarniciones individuales, tamaños reales de jarras y bebidas sobre fondo oscuro.
+MENU.filter(p=>p.cat==='Guarniciones').slice(0,4).forEach((p,i)=>p.img='garnish-'+i);
+MENU.filter(p=>p.cat==='Bebidas refrescantes').forEach((p,i)=>p.img='drink-'+i);
+MENU.filter(p=>p.cat==='Gaseosas y bebidas').forEach((p,i)=>p.img='soda-'+(i===12?10:i));

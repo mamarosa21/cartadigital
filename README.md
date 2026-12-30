@@ -45,3 +45,14 @@ Se verificaron sintaxis de JavaScript, 84 productos en 13 categorías, archivos 
 - Tipografías locales Oswald y DM Sans (licencias OFL incluidas); no requieren CDN.
 - Redes sociales: abrir data.js y completar SOCIAL_LINKS con las URL oficiales de Instagram, Facebook y TikTok. Mientras estén vacías, el botón de redes abre WhatsApp de la sede para solicitar sus enlaces.
 - Verificación: JavaScript, catálogo, existencia de imágenes, navegación por categoría, búsqueda, reglas de envases, extras y las tres posiciones del carrusel verificadas mediante pruebas automáticas de lógica. La interacción visual final en un navegador real queda pendiente de comprobar al actualizar GitHub.
+
+# Actualización V3
+- Sustituir los archivos raíz por los del ZIP V3; copiar las imágenes nuevas y reemplazar los archivos homónimos dentro de img/.
+- Guarniciones: huevo, hot dog, chorizo artesanal y chorizo ahumado fotografiados individualmente sin papas.
+- Jarras diferentes para ½ L y 1 L, también para frozen. Gaseosas y cervezas recreadas a partir de las presentaciones de referencia en un fondo de restaurante oscuro; las etiquetas son referenciales, comprobar presentación exacta antes de publicar.
+- Los tres banners conservan las fotos y rotación de 2 segundos, con máscara de fundido y nueva jerarquía de textos. Crédito Agencia Blink enlazado a WhatsApp 927 738 843.
+- Tarjetas visuales de pago: logos referenciales Yape y Plin (fuentes públicas), iconos de efectivo, tarjeta y transferencia. Seleccionar no realiza un cobro.
+- Cubiertos: por defecto sin cubiertos, modificable por el cliente. Propina voluntaria: S/0 por defecto, S/2, S/5, S/10 u otro monto. Se suma al total y se envía en el mensaje si es mayor que cero. No incluye costo de delivery.
+- WhatsApp: mensaje UTF-8 con emojis, asteriscos para negritas, saltos de línea y nombre, modalidad, mesa/dirección, forma de pago, cubiertos, detalles extra, productos, recargos y propina.
+- Las redes sociales oficiales continúan pendientes de completar en SOCIAL_LINKS; la llamada a la acción dirige a WhatsApp de la sede.
+- Verificación automatizada: catálogo, imágenes, reglas, formato y codificación del mensaje, recargos y propina (incluyendo los S/37 del ejemplo). Pendiente comprobar visualmente el flujo completo en un navegador real; el ejecutable disponible no contiene Chromium.
