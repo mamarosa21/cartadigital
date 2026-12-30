@@ -2,10 +2,10 @@ const SEDES={lima:{name:'Lima · San Juan de Lurigancho',short:'Lima',address:'A
 const SALSAS=['Acevichada','Agridulce','Búfalo','Criolla','BBQ','Americana'];
 const MENU=[];
 function add(cat,name,price,desc,img,pack=0,opts={}){MENU.push({id:'p'+MENU.length,cat,name,price,desc,img,pack,...opts})}
-const bro='Pollo empanizado o frito, papas en finas hierbas y cremas.';
+const bro='Pollo empanizado o frito, papa o camote frito a elección y cremas.';
 const salbro='Salchipapa con presa de pollo broaster, hot dog y cremas.';
 const most='Pollo empanizado, papas en finas hierbas, cremas y arroz a elección.';
-[['Ala',12,16,14,'a0'],['Entrepierna',14,17,16,'a1'],['Pierna',14,17,16,'a2'],['Pecho',17,19,19,'a3']].forEach(([n,b,s,m,i])=>{add('Broaster',n,b,bro,i,1,{salad:true,bro:true});add('Salchibroaster',n,s,salbro,'a4',1,{salad:true});add('Mostrito',n,m,most,'a5',1,{salad:true,rice:true})});
+[['Ala',12,16,14,'a0'],['Entrepierna',14,17,16,'a1'],['Pierna',14,17,16,'a2'],['Pecho',17,19,19,'a3']].forEach(([n,b,s,m,i])=>{add('Broaster',n,b,bro,i,1,{salad:true,broSide:true});add('Salchibroaster',n,s,salbro,'a4',1,{salad:true});add('Mostrito',n,m,most,'a5',1,{salad:true,rice:true})});
 const sp='Papas en finas hierbas y cremas.';
 [['La clásica',12,'Salchicha ahumada.','a6'],['Salchihuevo',14,'Salchicha ahumada y huevo.','b0'],['La melosa',17,'Salchicha ahumada, chorizo artesanal y huevo.','b0'],['Salchicriolla',17,'Salchicha ahumada, papas y salsa criolla.','b1'],['A lo pobre',18,'Salchicha ahumada, huevo y plátano frito.','a7'],['La tragona',26,'Salchicha ahumada, chorizo artesanal, doble huevo y queso fundido.','b0'],['Salchichorizo',19,'Chorizo artesanal y hot dog ahumado.','b2'],['Salchi Benji',19,'Papas, 3 porciones de hot dog y 2 huevos.','b3']].forEach(([n,p,d,i])=>add('Salchipapas',n,p,d+' '+sp,i,1,{salad:true}));
 add('Platos especiales','Pollo a la plancha',20,'Filete de pollo, papas en finas hierbas, arroz blanco y cremas.','a15',1,{salad:true});
