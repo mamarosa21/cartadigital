@@ -36,3 +36,18 @@ MENU.filter(p=>p.cat==='Hamburguesas crunch').forEach((p,i)=>{if(i>2)p.img=['e4'
 MENU.find(p=>p.name==='La reina Mamá Rosa').img='e7';
 MENU.filter(p=>p.cat==='Salchipapas').forEach(p=>{const pics={'Salchihuevo':'e8','La melosa':'e9','La tragona':'e10','Salchi Benji':'e11'};if(pics[p.name])p.img=pics[p.name]});
 MENU.find(p=>p.name==='Pepsi 625 ml').desc='Bebida embotellada. Fotografía referencial de presentación Pepsi 600 ml.';
+// Completar únicamente con las direcciones oficiales de Mamá Rosa.
+const SOCIAL_LINKS={Instagram:'',Facebook:'',TikTok:''};
+// V2: fotografías renovadas en perspectiva frontal de tres cuartos.
+const FRONT_PHOTOS={
+'Broaster':['chicken-0','chicken-1','chicken-2','chicken-3'],
+'Salchibroaster':['chicken-4','chicken-5','chicken-6','chicken-7'],
+'Mostrito':['chicken-8','chicken-9','chicken-10','chicken-11'],
+'Salchipapas':['salchi-0','salchi-1','salchi-2','salchi-3','salchi-4','salchi-5','salchi-6','salchi-7'],
+'Platos especiales':['salchi-8','salchi-9','salchi-10','salchi-11'],
+'Alitas':['wings-0','wings-1','wings-2','wings-3','wings-4','wings-5','wings-6'],
+'Hamburguesas artesanales':['burger-0','burger-1','burger-2','burger-3','burger-4','burger-5','burger-6'],
+'Hamburguesas crunch':['burger-7','burger-8','burger-9','burger-10','burger-11','burger-12'],
+'Guarniciones':['burger-14','burger-15','burger-13','burger-13','extra-0','extra-1','extra-2','extra-3','extra-4','extra-5']
+};
+for(const [category,photos] of Object.entries(FRONT_PHOTOS))MENU.filter(p=>p.cat===category).forEach((p,i)=>p.img=photos[i]);

@@ -35,3 +35,13 @@ Pepsi: Metro Perú y Shopstar. Agua: Coca-Cola Perú (San Luis). Inca Kola: Finv
 
 ## Verificación
 Se verificaron sintaxis de JavaScript, 84 productos en 13 categorías, archivos de imagen, números de ambas sedes y casos de cálculo de extras/envases mediante una prueba automatizada. La prueba interactiva en Chromium no pudo ejecutarse porque el navegador local no estaba instalado; se recomienda probar el flujo completo en el enlace de GitHub antes de compartirlo con clientes.
+
+# Actualización V2
+- Sustituir los archivos de la raíz del repositorio por los del ZIP V2. Subir el contenido de la carpeta img a la carpeta img ya existente; los nombres de fotografías V2 son nuevos. No es necesario eliminar las fotografías V1 del repositorio.
+- Sección inicial Broaster, navegación desplegable, una categoría por vez, botones anterior/siguiente. El buscador sí consulta toda la carta.
+- Carrusel de tres especialidades con transición cada 2 segundos, botones manuales y pausa; respeta la preferencia de movimiento reducido.
+- Cinta animada de textos de izquierda a derecha; fotos de platos en fondo oscuro y vista frontal de tres cuartos, 54 productos de comida reilustrados (algunas fotos compartidas). Las bebidas comerciales mantienen las referencias de V1.
+- Ventana de producto, carrito y ayuda flotante renovados. Se preservaron todas las sedes, precios y reglas de pedido de V1.
+- Tipografías locales Oswald y DM Sans (licencias OFL incluidas); no requieren CDN.
+- Redes sociales: abrir data.js y completar SOCIAL_LINKS con las URL oficiales de Instagram, Facebook y TikTok. Mientras estén vacías, el botón de redes abre WhatsApp de la sede para solicitar sus enlaces.
+- Verificación: JavaScript, catálogo, existencia de imágenes, navegación por categoría, búsqueda, reglas de envases, extras y las tres posiciones del carrusel verificadas mediante pruebas automáticas de lógica. La interacción visual final en un navegador real queda pendiente de comprobar al actualizar GitHub.
