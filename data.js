@@ -3,7 +3,7 @@ const SALSAS=['Acevichada','Agridulce','Búfalo','Criolla','BBQ','Americana'];
 const MENU=[];
 function add(cat,name,price,desc,img,pack=0,opts={}){MENU.push({id:'p'+MENU.length,cat,name,price,desc,img,pack,...opts})}
 const bro='Pollo empanizado o frito, papas en finas hierbas y cremas.';
-const salbro='Salchipapa con trozos de pollo broaster, hot dog y cremas.';
+const salbro='Salchipapa con presa de pollo broaster, hot dog y cremas.';
 const most='Pollo empanizado, papas en finas hierbas, cremas y arroz a elección.';
 [['Ala',12,16,14,'a0'],['Entrepierna',14,17,16,'a1'],['Pierna',14,17,16,'a2'],['Pecho',17,19,19,'a3']].forEach(([n,b,s,m,i])=>{add('Broaster',n,b,bro,i,1,{salad:true,bro:true});add('Salchibroaster',n,s,salbro,'a4',1,{salad:true});add('Mostrito',n,m,most,'a5',1,{salad:true,rice:true})});
 const sp='Papas en finas hierbas y cremas.';
